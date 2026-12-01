@@ -30,3 +30,25 @@
 8. Angka phi lingkaran dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
 9. Tampilkan hasil perkalian tersebut sebagai keliling lingkaran
 10. Selesai
+
+---
+
+### Flowchart Menentukan Bilangan Ganjil dan Genap
+
+```mermaid
+
+flowchart TD
+
+start@{ shape: "sm-circ", label: "Start" }
+bilangan@{ shape: "lean-r", label: "bilangan"}
+process@{ shape: rect, label: "bilangan%2"}
+decision@{ shape: diamond, label: "bilangan==0" }
+genap@{ shape: "lean-r", label: "genap"}
+ganjil@{ shape: "lean-r", label: "ganjil"}
+stop@{ shape: framed-circle, label: "Stop" }
+
+start --> bilangan --> process --> decision
+decision --> |ya| genap --> stop
+decision --> |tidak| ganjil --> stop
+
+```
