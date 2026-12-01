@@ -17,3 +17,14 @@
 5. Jika hasil pembagiannya sama dengan 0, maka angka tersebut merupakan bilangan genap
 6. Jika hasil pembagiannya tidak sama dengan 0, maka angka tersebut merupakan bilangan ganjil
 7. Selesai
+
+## Menghitung Luar dan Keliling Lingkaran
+
+1. Mulai
+2. Masukkan angka jari-jari lingkaran
+3. Masukkan angka phi lingkaran
+4. Angka phi lingkaran dikalikan dengan jari-jari lingkaran dua kali
+5. Tampilkan hasil perkalian tersebut sebagai luar lingkaran
+6. Angka phi lingkaran dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
+7. Tampilkan hasil perkalian tersebut sebagai keliling lingkaran
+8. Selesai
