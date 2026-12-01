@@ -24,10 +24,10 @@
 3. Bagi jari-jari lingkaran dengan 7
 4. Jika hasil pembagian jari-jari lingkaran dengan 7 sama dengan 0, maka gunakan 22/7 sebagai phi
 5. Jika tidak, maka gunakan 3,14 sebagai phi
-6. Untuk menghitung luas, phi dikalikan dengan jari-jari lingkaran dua kali
-7. Tampilkan hasil perhitungan luas lingkaran
-8. Untuk menghitung keliling, phi dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
-9. Tampilkan hasil keliling lingkaran
+6. Untuk menghitung luas, phi dikalikan dengan jari-jari lingkaran yang dikuadratkan
+7. Untuk menghitung keliling, phi dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
+8. Tampilkan hasil perhitungan luas lingkaran
+9. Tampilkan hasil perhitungan keliling lingkaran
 10. Selesai
 
 ---
@@ -49,5 +49,31 @@ stop@{ shape: framed-circle, label: "Stop" }
 start --> bilangan --> process --> decision
 decision --> |ya| genap --> stop
 decision --> |tidak| ganjil --> stop
+
+```
+
+---
+
+### Flowchart Menghitung Luas dan Keliling Lingkaran
+
+```mermaid
+
+flowchart TD
+
+start@{ shape: "sm-circ", label: "Start" }
+r@{ shape: "lean-r", label: "r"}
+process@{ shape: rect, label: "mod = r % 7"}
+decision@{ shape: diamond, label: "mod == 0" }
+phi1@{ shape: rect, label: "phi = 22/7"}
+phi2@{ shape: rect, label: "phi = 3,14"}
+luas@{ shape: rect, label: "luas = phi * r * r"}
+keliling@{ shape: rect, label: "keliling = 2 * phi * r"}
+oluas@{ shape: "lean-r", label: "luas"}
+okeliling@{ shape: "lean-r", label: "keliling"}
+stop@{ shape: framed-circle, label: "Stop" }
+
+start --> r --> process --> decision
+decision --> |ya| phi1 --> luas
+decision --> |tidak| phi2 --> luas --> keliling --> oluas --> okeliling --> stop
 
 ```
