@@ -81,10 +81,13 @@ decision --> |tidak| phi2 --> luas --> keliling --> oluas --> okeliling --> stop
 
 ```pseudo
 DECLARE bilangan : INTEGER
+DECLARE mod : INTEGER
 
 INPUT bilangan
 
-IF bilangan MOD 2 = 0 THEN
+mod <- bilangan MOD 2
+
+IF mod = 0 THEN
     OUTPUT "Bilangan adalah genap"
 ELSE
     OUTPUT "Bilangan adalah ganjil"
