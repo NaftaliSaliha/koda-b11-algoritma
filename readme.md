@@ -22,9 +22,11 @@
 
 1. Mulai
 2. Masukkan angka jari-jari lingkaran
-3. Tentukan phi lingkaran sebagai 3,14 atau 22/7
-4. Angka phi lingkaran dikalikan dengan jari-jari lingkaran dua kali
-5. Tampilkan hasil perkalian tersebut sebagai luar lingkaran
-6. Angka phi lingkaran dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
-7. Tampilkan hasil perkalian tersebut sebagai keliling lingkaran
-8. Selesai
+3. Bagi jari-jari lingkaran dengan 7
+4. Jika hasil pembagian jari-jari lingkaran dengan 7 sama dengan 0, maka gunakan 22/7 sebagai phi lingkaran
+5. Jika hasil pembagian jari-jari lingkaran tidak sama dengan 0, maka gunakan 3,14 sebagai phi lingkaran
+6. Angka phi lingkaran dikalikan dengan jari-jari lingkaran dua kali
+7. Tampilkan hasil perkalian tersebut sebagai luar lingkaran
+8. Angka phi lingkaran dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
+9. Tampilkan hasil perkalian tersebut sebagai keliling lingkaran
+10. Selesai
