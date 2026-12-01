@@ -13,9 +13,8 @@
 1. Mulai
 2. Masukkan angka yang mau ditentukan
 3. Bagi angka yang sudah dimasukkan dengan 2
-4. Simpan hasil sisa pembagiannya
-5. Jika hasil pembagiannya sama dengan 0, maka angka tersebut merupakan bilangan genap
-6. Jika hasil pembagiannya tidak sama dengan 0, maka angka tersebut merupakan bilangan ganjil
+4. Jika hasil pembagian dengan 2 sama dengan 0, maka tampilkan genap
+6. Jika hasil pembagian dengan 2 tidak sama dengan 0, maka tampilkan ganjil
 7. Selesai
 
 ## Menghitung Luar dan Keliling Lingkaran
