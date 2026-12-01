@@ -41,8 +41,8 @@ flowchart TD
 
 start@{ shape: "sm-circ", label: "Start" }
 bilangan@{ shape: "lean-r", label: "bilangan"}
-process@{ shape: rect, label: "bilangan%2"}
-decision@{ shape: diamond, label: "bilangan==0" }
+process@{ shape: rect, label: "mod = bilangan % 2"}
+decision@{ shape: diamond, label: "mod == 0" }
 genap@{ shape: "lean-r", label: "genap"}
 ganjil@{ shape: "lean-r", label: "ganjil"}
 stop@{ shape: framed-circle, label: "Stop" }
