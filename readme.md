@@ -13,7 +13,7 @@
 1. Mulai
 2. Masukkan angka yang mau ditentukan
 3. Hitung sisa hasil bagi angka yang dimasukkan dengan 2
-4. Jika hasil pembagian dengan 2 sama dengan 0, maka tampilkan genap
+4. Jika hasilnya sama dengan 0, maka tampilkan genap
 6. Jika tidak, maka tampilkan ganjil
 7. Selesai
 
