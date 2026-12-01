@@ -14,7 +14,7 @@
 2. Masukkan angka yang mau ditentukan
 3. Bagi angka yang sudah dimasukkan dengan 2
 4. Jika hasil pembagian dengan 2 sama dengan 0, maka tampilkan genap
-6. Jika hasil pembagian dengan 2 tidak sama dengan 0, maka tampilkan ganjil
+6. Jika tidak, maka tampilkan ganjil
 7. Selesai
 
 ## Menghitung Luar dan Keliling Lingkaran
