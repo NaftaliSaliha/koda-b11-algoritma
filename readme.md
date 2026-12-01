@@ -21,8 +21,8 @@
 
 1. Mulai
 2. Masukkan angka jari-jari lingkaran
-3. Bagi jari-jari lingkaran dengan 7
-4. Jika hasil pembagian jari-jari lingkaran dengan 7 sama dengan 0, maka gunakan 22/7 sebagai phi
+3. Hitung sisa hasil bagi jari-jari lingkaran dengan 7
+4. Jika hasilnya sama dengan 0, maka gunakan 22/7 sebagai phi
 5. Jika tidak, maka gunakan 3,14 sebagai phi
 6. Untuk menghitung luas, phi dikalikan dengan jari-jari lingkaran yang dikuadratkan
 7. Untuk menghitung keliling, phi dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
