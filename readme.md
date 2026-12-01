@@ -88,8 +88,8 @@ INPUT bilangan
 mod <- bilangan MOD 2
 
 IF mod = 0 THEN
-    OUTPUT "Bilangan adalah genap"
+    OUTPUT "Genap"
 ELSE
-    OUTPUT "Bilangan adalah ganjil"
+    OUTPUT "Ganjil"
 ENDIF
 ```
