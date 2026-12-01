@@ -93,3 +93,29 @@ ELSE
     OUTPUT "Ganjil"
 ENDIF
 ```
+
+### Menghitung Luas dan Keliling Lingkaran
+
+```pseudo
+DECLARE r : INTEGER
+DECLARE mod : INTEGER
+DECLARE phi : REAL
+DECLARE luas : REAL
+DECLARE keliling : REAL
+
+INPUT r
+
+mod <- r MOD 7
+
+IF mod = 0 THEN
+    phi <- 22/7
+ELSE
+    phi <- 3.14
+ENDIF
+
+luas <- phi * r * r
+keliling <- 2 * phi * r
+
+OUTPUT "Luas: ", luas
+OUTPUT "Keliling: ", keliling
+```
