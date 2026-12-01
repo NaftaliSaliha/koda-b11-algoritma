@@ -75,3 +75,18 @@ decision --> |ya| phi1 --> luas
 decision --> |tidak| phi2 --> luas --> keliling --> oluas --> okeliling --> stop
 
 ```
+
+## Pseudocode
+### Menentukan Bilangan Ganjil dan Genap
+
+```pseudo
+DECLARE bilangan : INTEGER
+
+INPUT bilangan
+
+IF bilangan MOD 2 = 0 THEN
+    OUTPUT "Bilangan adalah genap"
+ELSE
+    OUTPUT "Bilangan adalah ganjil"
+ENDIF
+```
