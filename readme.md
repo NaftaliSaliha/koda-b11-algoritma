@@ -1,5 +1,6 @@
 # Algoritma
-## Cara Memindahkan Air di Dalam Gelas
+## Deskriptif
+### Cara Memindahkan Air di Dalam Gelas
 
 1. Mulai
 2. Siapkan gelas kosong
@@ -8,7 +9,7 @@
 5. Tuangkan gelas yang berisi teh kedalam gelas kosong yang sebelumnya berisi kopi
 6. Selesai
 
-## Menentukan Bilangan Ganjil atau Genap
+### Menentukan Bilangan Ganjil atau Genap
 
 1. Mulai
 2. Masukkan angka yang mau ditentukan
@@ -17,7 +18,7 @@
 6. Jika tidak, maka tampilkan ganjil
 7. Selesai
 
-## Menghitung Luar dan Keliling Lingkaran
+### Menghitung Luar dan Keliling Lingkaran
 
 1. Mulai
 2. Masukkan angka jari-jari lingkaran
@@ -30,9 +31,8 @@
 9. Tampilkan hasil perhitungan keliling lingkaran
 10. Selesai
 
----
-
-### Flowchart Menentukan Bilangan Ganjil dan Genap
+## Flowchart
+### Menentukan Bilangan Ganjil dan Genap
 
 ```mermaid
 
@@ -52,9 +52,7 @@ decision --> |tidak| ganjil --> stop
 
 ```
 
----
-
-### Flowchart Menghitung Luas dan Keliling Lingkaran
+### Menghitung Luas dan Keliling Lingkaran
 
 ```mermaid
 
