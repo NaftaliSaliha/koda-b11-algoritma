@@ -12,7 +12,7 @@
 
 1. Mulai
 2. Masukkan angka yang mau ditentukan
-3. Bagi angka yang sudah dimasukkan dengan 2
+3. Hitung sisa hasil bagi angka yang dimasukkan dengan 2
 4. Jika hasil pembagian dengan 2 sama dengan 0, maka tampilkan genap
 6. Jika tidak, maka tampilkan ganjil
 7. Selesai
@@ -22,12 +22,12 @@
 1. Mulai
 2. Masukkan angka jari-jari lingkaran
 3. Bagi jari-jari lingkaran dengan 7
-4. Jika hasil pembagian jari-jari lingkaran dengan 7 sama dengan 0, maka gunakan 22/7 sebagai phi lingkaran
-5. Jika hasil pembagian jari-jari lingkaran dengan 7 tidak sama dengan 0, maka gunakan 3,14 sebagai phi lingkaran
-6. Angka phi lingkaran dikalikan dengan jari-jari lingkaran dua kali
-7. Tampilkan hasil perkalian tersebut sebagai luas lingkaran
-8. Angka phi lingkaran dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
-9. Tampilkan hasil perkalian tersebut sebagai keliling lingkaran
+4. Jika hasil pembagian jari-jari lingkaran dengan 7 sama dengan 0, maka gunakan 22/7 sebagai phi
+5. Jika tidak, maka gunakan 3,14 sebagai phi
+6. Untuk menghitung luas, phi dikalikan dengan jari-jari lingkaran dua kali
+7. Tampilkan hasil perhitungan luas lingkaran
+8. Untuk menghitung keliling, phi dikalikan dengan 2 dan dikalikan dengan jari-jari lingkaran
+9. Tampilkan hasil keliling lingkaran
 10. Selesai
 
 ---
